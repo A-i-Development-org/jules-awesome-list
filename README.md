@@ -55,7 +55,7 @@
 
 ## Debugging
 
-- `// Help me fix {a specific} error...`
+- `// Help me resolve {a specific} issue...`
   <sub>For any repo where you're stuck on a runtime or build error.</sub>
 
 - `// Why is {this specific snippet of code} slow?`
